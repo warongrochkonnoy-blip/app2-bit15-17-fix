@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "name": "Poco F9 Ultra",
+        "price": 31900,
+        "stock": 2,
+        "category": "โทรศัพท์",
+        "image": "https://i02.appmifile.com/mi-com-product/fly-birds/poco-f9-ultra/m/bg-screen23.png"
+    },
+    {
+        "id": 2,
+        "name": "iQOO 16",
+        "price": 38100,
+        "stock": 2,
+        "category": "โทรศัพท์",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzQgtDqveyZM-y6UoMIZZdGJrnB3T5SJlUWcx_z0vQy7HqM61UCA3TpDE&s=10"
+    },
+    {
+        "id": 3,
+        "name": "Oppo Find x9 Ultra",
+        "price": 48699,
+        "stock": 2,
+        "category": "โทรศัพท์",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMNhA85PqKS02v7uUT4Mph0PO_sARW6zAlNYa6hSM_uA&s=10"
+    },
+    {
+        "id": 4,
+        "name": "Redmi Turbo 5 Max",
+        "stock": 2,
+        "price": 15100,
+        "category": "โทรศัพท์",
+        "image": "https://down-th.img.susercontent.com/file/th-11134207-81ztg-mk2gkcrsy70m04"
+    },
+    {
+        "id": 5,
+        "name": "Xiaomi 18 Ultra",
+        "price": 57999,
+        "category": "โทรศัพท์",
+        "stock": 2,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkM6ORpnLi5F6R3JNWM0U8tmfKLYuGlVisL1bWufrkhiSQRz_994rrKL9z&s=10"
+    },
+    {
+        "id": 6,
+        "name": "Iphone Duo",
+        "price": 87900,
+        "category": "โทรศัพท์",
+        "stock": 2,
+        "image": "https://www.istudiobyspvi.com/cdn/shop/files/IMG-21444138_m_jpeg_1_da1fe9ee-8561-4b6e-9f2a-b49ee9ee81fa.jpg?v=1788983868&width=823"
+    },
+    {
+        "id": 7,
+        "name": "Infinix 50 Pro",
+        "price": 15999,
+        "stock": 2,
+        "category": "โทรศัพท์",
+        "image": "https://static-jaymart.com/ecom/public/3CSvCvppkwF21oXDUADgqr0GKb0.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Redmagic 12 Pro",
+        "stock": 2,
+        "price": 40990,
+        "category": "โทรศัพท์",
+        "image": "https://th.redmagic.gg/cdn/shop/files/RM_12_PRO_Variant_Nightfreeze_2_600x600.png?v=1793948189"
+    },
+    {
+        "id": 9,
+        "name": "ASUS ROG Phone 9 Pro",
+        "price": 49990,
+        "stock": 2,
+        "category": "โทรศัพท์",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRblv7b-TZLOpth2mukomUeazMsBnDFv2SYjN97NbllQWoPyxnO3V07zemG&s=10"
+    },
+    {
+        "id": 10,
+        "name": "Xiaomi Black Shark 5 Pro 5g",
+        "price": 9500,
+        "stock": 2,
+        "category": "โทรศัพท์",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEE1u_IlUi08tAD61TS3oQrnR4OlqtFMnRMLV8RJQcUR1vaCmkElGhEf4&s=10"
+    }
+]
